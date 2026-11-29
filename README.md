@@ -24,6 +24,7 @@
 | [scripts/](scripts/) | ログ収集・サイト生成 |
 | [site/](site/) | 閲覧UIの HTML・CSS・JavaScript |
 | [tests/](tests/) | データ生成・閲覧UIのテスト |
+| [CHANGELOG.md](CHANGELOG.md) | 収集処理・閲覧UI・運用など devlog 自体の主要な変更履歴 |
 
 ## 設定・運用を調べる
 
