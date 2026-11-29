@@ -22,7 +22,7 @@
 | markdownutil | 2026-11-27 | PR | [#36 ライセンス整備：自作部分にMIT Licenseを付与](https://github.com/YanTKYS/markdownutil/pull/36) |
 | markdown-library | 2026-11-20 | PR | [#11 「糸の交点」を Markdown Library に適用する](https://github.com/YanTKYS/markdown-library/pull/11) |
 | nestsuite | 2026-08-25 | PR | [#611 v2.26.1: Consolidate documentation and remove version-specific comments](https://github.com/YanTKYS/nestsuite/pull/611) |
-| news-watch | 2026-11-27 | direct commit | [`b111ce6` chore: collect news 2026-11-27](https://github.com/YanTKYS/news-watch/commit/b111ce631209d4afd1eaaa495745de6195993be9) |
+| news-watch | 2026-11-28 | direct commit | [`52422bc` chore: collect news 2026-11-28](https://github.com/YanTKYS/news-watch/commit/52422bcec5cf3b705e6e322bba44a7abc4f69a86) |
 | nonpaper | 2026-11-27 | PR | [#22 ライセンス整備：自作部分にMIT Licenseを付与](https://github.com/YanTKYS/nonpaper/pull/22) |
 | pdfengine | 2026-11-04 | PR | [#123 編集の方式の比較PoC：stateless redaction＋段落再描画の実測（Issue #122）](https://github.com/YanTKYS/pdfengine/pull/123) |
 | proxypac | 2026-11-27 | PR | [#9 ライセンス整備：自作部分にMIT Licenseを付与](https://github.com/YanTKYS/proxypac/pull/9) |
