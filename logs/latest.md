@@ -19,13 +19,13 @@
 | kanban | 2026-11-29 | PR | [#22 CHANGELOG.mdの整備（主要な変更履歴の記録）](https://github.com/YanTKYS/kanban/pull/22) |
 | lgpwmng | 2026-11-29 | PR | [#34 README整備：利用ガイドを分離し、開発・配布情報への導線を整理（#33）](https://github.com/YanTKYS/lgpwmng/pull/34) |
 | mailexporter | 2026-11-29 | PR | [#14 CHANGELOG.mdの整備（主要な変更履歴の記録）](https://github.com/YanTKYS/mailexporter/pull/14) |
-| markdownutil | 2026-11-27 | PR | [#36 ライセンス整備：自作部分にMIT Licenseを付与](https://github.com/YanTKYS/markdownutil/pull/36) |
+| markdownutil | 2026-11-30 | PR | [#38 v0.7.4：AnyDoc WASM 0.2.5・docx 9.16.2への更新](https://github.com/YanTKYS/markdownutil/pull/38) |
 | markdown-library | 2026-11-29 | PR | [#13 README整備：利用・登録・管理手順の整理 (#12)](https://github.com/YanTKYS/markdown-library/pull/13) |
 | nestsuite | 2026-08-25 | PR | [#611 v2.26.1: Consolidate documentation and remove version-specific comments](https://github.com/YanTKYS/nestsuite/pull/611) |
-| news-watch | 2026-11-29 | PR | [#40 docs: CHANGELOG.mdを新設し、READMEからリンクする](https://github.com/YanTKYS/news-watch/pull/40) |
+| news-watch | 2026-11-30 | direct commit | [`2ecfba9` chore: collect news 2026-11-30](https://github.com/YanTKYS/news-watch/commit/2ecfba9b5fb2c998286c965b2751cf96972eb444) |
 | nonpaper | 2026-11-27 | PR | [#22 ライセンス整備：自作部分にMIT Licenseを付与](https://github.com/YanTKYS/nonpaper/pull/22) |
 | pdfengine | 2026-11-04 | PR | [#123 編集の方式の比較PoC：stateless redaction＋段落再描画の実測（Issue #122）](https://github.com/YanTKYS/pdfengine/pull/123) |
-| proxypac | 2026-11-27 | PR | [#9 ライセンス整備：自作部分にMIT Licenseを付与](https://github.com/YanTKYS/proxypac/pull/9) |
+| proxypac | 2026-12-01 | direct commit | [`ba842a6` Add files via upload](https://github.com/YanTKYS/proxypac/commit/ba842a6a6a419bf5d48192880cbc41011e631c44) |
 | quotaplayer | 2026-08-30 | PR | [#24 Fix playback speed, time display, and error handling issues](https://github.com/YanTKYS/quotaplayer/pull/24) |
 | signage | 2026-11-29 | PR | [#41 CHANGELOG.md の整備（主要な変更履歴の記録）](https://github.com/YanTKYS/signage/pull/41) |
 | since | 2026-11-29 | PR | [#13 CHANGELOG.mdの整備（主要な変更履歴の記録）](https://github.com/YanTKYS/since/pull/13) |
