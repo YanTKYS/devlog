@@ -1,27 +1,19 @@
 <!-- このファイルは自動生成されます。手で編集しないでください。 -->
 
-# Yesterday - 2026-11-30
+# Yesterday - 2026-12-02
+
+### benri
+
+- PR #172 スライド作成（Marp）：HTML・編集可能なPPTX出力をmarkdownutil v0.8.1から移植
+  - merged
+  - https://github.com/YanTKYS/benri/pull/172
 
 ### markdownutil
 
-- PR #42 v0.8.1：PPTX出力時のテキストレイアウト精度向上
+- PR #46 v0.8.2: PPTX出力の文中コードと入れ子リストの編集性を改善
   - merged
-  - https://github.com/YanTKYS/markdownutil/pull/42
+  - https://github.com/YanTKYS/markdownutil/pull/46
 
-- PR #40 v0.8.0：MarpスライドのPowerPoint（PPTX）出力対応（試験機能）
+- PR #44 PPTX出力の技術評価報告（v0.8.1）
   - merged
-  - https://github.com/YanTKYS/markdownutil/pull/40
-
-- PR #38 v0.7.4：AnyDoc WASM 0.2.5・docx 9.16.2への更新
-  - merged
-  - https://github.com/YanTKYS/markdownutil/pull/38
-
-### news-watch
-
-- Commit `a792b2a` chore: weekly review 2026-11-30
-  - direct commit
-  - https://github.com/YanTKYS/news-watch/commit/a792b2a0424a8c4c6216cd7d571e5b498c753ad6
-
-- Commit `2ecfba9` chore: collect news 2026-11-30
-  - direct commit
-  - https://github.com/YanTKYS/news-watch/commit/2ecfba9b5fb2c998286c965b2751cf96972eb444
+  - https://github.com/YanTKYS/markdownutil/pull/44
