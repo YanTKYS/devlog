@@ -6,7 +6,7 @@
 
 | Repository | 最新記録 | 種別 | 内容 |
 | --- | --- | --- | --- |
-| benri | 2026-12-02 | PR | [#172 スライド作成（Marp）：HTML・編集可能なPPTX出力をmarkdownutil v0.8.1から移植](https://github.com/YanTKYS/benri/pull/172) |
+| benri | 2026-12-03 | PR | [#174 PDF簡易操作：日本語CIDフォントの文字が画像変換時に欠落する問題を修正（PDF.jsのCMap同梱・設定）](https://github.com/YanTKYS/benri/pull/174) |
 | chouseisan | 2026-11-29 | PR | [#33 CHANGELOG.mdの整備（主要な変更履歴の記録）](https://github.com/YanTKYS/chouseisan/pull/33) |
 | clock | 2026-11-29 | PR | [#39 CHANGELOG.mdの整備（主要な変更履歴の記録）](https://github.com/YanTKYS/clock/pull/39) |
 | desknets_noticer | 2026-08-25 | PR | [#6 Refactor documentation and code comments for clarity](https://github.com/YanTKYS/desknets_noticer/pull/6) |
@@ -22,7 +22,7 @@
 | markdownutil | 2026-12-02 | PR | [#44 PPTX出力の技術評価報告（v0.8.1）](https://github.com/YanTKYS/markdownutil/pull/44) |
 | markdown-library | 2026-11-29 | PR | [#13 README整備：利用・登録・管理手順の整理 (#12)](https://github.com/YanTKYS/markdown-library/pull/13) |
 | nestsuite | 2026-08-25 | PR | [#611 v2.26.1: Consolidate documentation and remove version-specific comments](https://github.com/YanTKYS/nestsuite/pull/611) |
-| news-watch | 2026-12-01 | direct commit | [`263d878` chore: collect news 2026-12-01](https://github.com/YanTKYS/news-watch/commit/263d878b83d05efd73e64527d30d4a721d84a994) |
+| news-watch | 2026-12-03 | direct commit | [`c33fa82` chore: collect news 2026-12-03](https://github.com/YanTKYS/news-watch/commit/c33fa82c88d62ad0405114d20be90aab78339118) |
 | nonpaper | 2026-11-27 | PR | [#22 ライセンス整備：自作部分にMIT Licenseを付与](https://github.com/YanTKYS/nonpaper/pull/22) |
 | pdfengine | 2026-11-04 | PR | [#123 編集の方式の比較PoC：stateless redaction＋段落再描画の実測（Issue #122）](https://github.com/YanTKYS/pdfengine/pull/123) |
 | proxypac | 2026-12-01 | PR | [#11 型と彩（N案）Skillの独立適用検証：iProxypac](https://github.com/YanTKYS/proxypac/pull/11) |
