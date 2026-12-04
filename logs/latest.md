@@ -22,7 +22,7 @@
 | markdownutil | 2026-12-02 | PR | [#44 PPTX出力の技術評価報告（v0.8.1）](https://github.com/YanTKYS/markdownutil/pull/44) |
 | markdown-library | 2026-11-29 | PR | [#13 README整備：利用・登録・管理手順の整理 (#12)](https://github.com/YanTKYS/markdown-library/pull/13) |
 | nestsuite | 2026-08-25 | PR | [#611 v2.26.1: Consolidate documentation and remove version-specific comments](https://github.com/YanTKYS/nestsuite/pull/611) |
-| news-watch | 2026-12-03 | direct commit | [`c33fa82` chore: collect news 2026-12-03](https://github.com/YanTKYS/news-watch/commit/c33fa82c88d62ad0405114d20be90aab78339118) |
+| news-watch | 2026-12-04 | PR | [#42 chore: 月刊レビューの定期自動生成を停止（手動実行のみ）](https://github.com/YanTKYS/news-watch/pull/42) |
 | nonpaper | 2026-11-27 | PR | [#22 ライセンス整備：自作部分にMIT Licenseを付与](https://github.com/YanTKYS/nonpaper/pull/22) |
 | pdfengine | 2026-11-04 | PR | [#123 編集の方式の比較PoC：stateless redaction＋段落再描画の実測（Issue #122）](https://github.com/YanTKYS/pdfengine/pull/123) |
 | proxypac | 2026-12-01 | PR | [#11 型と彩（N案）Skillの独立適用検証：iProxypac](https://github.com/YanTKYS/proxypac/pull/11) |
