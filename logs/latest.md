@@ -7,7 +7,7 @@
 | Repository | 最新記録 | 種別 | 内容 |
 | --- | --- | --- | --- |
 | benri | 2026-12-03 | PR | [#174 PDF簡易操作：日本語CIDフォントの文字が画像変換時に欠落する問題を修正（PDF.jsのCMap同梱・設定）](https://github.com/YanTKYS/benri/pull/174) |
-| chouseisan | 2026-11-29 | PR | [#33 CHANGELOG.mdの整備（主要な変更履歴の記録）](https://github.com/YanTKYS/chouseisan/pull/33) |
+| chouseisan | 2026-12-07 | PR | [#35 HTTP環境でもイベント共有URLをコピーボタンでコピーできるようにする](https://github.com/YanTKYS/chouseisan/pull/35) |
 | clock | 2026-12-06 | PR | [#41 設定画面の標準dialog化とキーボード操作の整理](https://github.com/YanTKYS/clock/pull/41) |
 | desknets_noticer | 2026-08-25 | PR | [#6 Refactor documentation and code comments for clarity](https://github.com/YanTKYS/desknets_noticer/pull/6) |
 | devlog | 2026-11-29 | PR | [#34 docs: CHANGELOG.mdを新設し主要な変更履歴を整理](https://github.com/YanTKYS/devlog/pull/34) |
@@ -19,10 +19,10 @@
 | kanban | 2026-11-29 | PR | [#22 CHANGELOG.mdの整備（主要な変更履歴の記録）](https://github.com/YanTKYS/kanban/pull/22) |
 | lgpwmng | 2026-11-29 | PR | [#34 README整備：利用ガイドを分離し、開発・配布情報への導線を整理（#33）](https://github.com/YanTKYS/lgpwmng/pull/34) |
 | mailexporter | 2026-11-29 | PR | [#14 CHANGELOG.mdの整備（主要な変更履歴の記録）](https://github.com/YanTKYS/mailexporter/pull/14) |
-| markdownutil | 2026-12-06 | PR | [#48 ヘルプダイアログを標準の<dialog>で簡素化](https://github.com/YanTKYS/markdownutil/pull/48) |
+| markdownutil | 2026-12-08 | PR | [#50 v0.9.0：スライド背景画像のファイル選択・設定](https://github.com/YanTKYS/markdownutil/pull/50) |
 | markdown-library | 2026-11-29 | PR | [#13 README整備：利用・登録・管理手順の整理 (#12)](https://github.com/YanTKYS/markdown-library/pull/13) |
 | nestsuite | 2026-08-25 | PR | [#611 v2.26.1: Consolidate documentation and remove version-specific comments](https://github.com/YanTKYS/nestsuite/pull/611) |
-| news-watch | 2026-12-06 | direct commit | [`3a6dd95` chore: collect news 2026-12-06](https://github.com/YanTKYS/news-watch/commit/3a6dd95100df378410d35e9dafbe4a6cd76dee58) |
+| news-watch | 2026-12-07 | direct commit | [`eecf84d` chore: collect news 2026-12-07](https://github.com/YanTKYS/news-watch/commit/eecf84dfdb072368545afbbdfa380a57c7143aae) |
 | nonpaper | 2026-11-27 | PR | [#22 ライセンス整備：自作部分にMIT Licenseを付与](https://github.com/YanTKYS/nonpaper/pull/22) |
 | pdfengine | 2026-11-04 | PR | [#123 編集の方式の比較PoC：stateless redaction＋段落再描画の実測（Issue #122）](https://github.com/YanTKYS/pdfengine/pull/123) |
 | proxypac | 2026-12-01 | PR | [#11 型と彩（N案）Skillの独立適用検証：iProxypac](https://github.com/YanTKYS/proxypac/pull/11) |

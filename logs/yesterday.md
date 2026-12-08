@@ -1,33 +1,19 @@
 <!-- このファイルは自動生成されます。手で編集しないでください。 -->
 
-# Yesterday - 2026-12-06
+# Yesterday - 2026-12-07
 
-### clock
+### chouseisan
 
-- PR #41 設定画面の標準dialog化とキーボード操作の整理
+- PR #35 HTTP環境でもイベント共有URLをコピーボタンでコピーできるようにする
   - merged
-  - https://github.com/YanTKYS/clock/pull/41
-
-### fusen
-
-- PR #17 付箋の色変更を標準ボタンにし、ツールのキーボード操作を妨げない
-  - merged
-  - https://github.com/YanTKYS/fusen/pull/17
-
-### markdownutil
-
-- PR #48 ヘルプダイアログを標準の<dialog>で簡素化
-  - merged
-  - https://github.com/YanTKYS/markdownutil/pull/48
+  - https://github.com/YanTKYS/chouseisan/pull/35
 
 ### news-watch
 
-- Commit `3a6dd95` chore: collect news 2026-12-06
+- Commit `97b80ec` chore: weekly review 2026-12-07
   - direct commit
-  - https://github.com/YanTKYS/news-watch/commit/3a6dd95100df378410d35e9dafbe4a6cd76dee58
+  - https://github.com/YanTKYS/news-watch/commit/97b80ec4e3da85843f4e5628ee02fd845611c44c
 
-### signage
-
-- PR #43 ヘルプ・初回案内モーダルを標準 dialog 化
-  - merged
-  - https://github.com/YanTKYS/signage/pull/43
+- Commit `eecf84d` chore: collect news 2026-12-07
+  - direct commit
+  - https://github.com/YanTKYS/news-watch/commit/eecf84dfdb072368545afbbdfa380a57c7143aae
