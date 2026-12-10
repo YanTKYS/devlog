@@ -22,7 +22,7 @@
 | markdownutil | 2026-12-08 | PR | [#50 v0.9.0：スライド背景画像のファイル選択・設定](https://github.com/YanTKYS/markdownutil/pull/50) |
 | markdown-library | 2026-11-29 | PR | [#13 README整備：利用・登録・管理手順の整理 (#12)](https://github.com/YanTKYS/markdown-library/pull/13) |
 | nestsuite | 2026-08-25 | PR | [#611 v2.26.1: Consolidate documentation and remove version-specific comments](https://github.com/YanTKYS/nestsuite/pull/611) |
-| news-watch | 2026-12-08 | direct commit | [`fa3e3dd` chore: collect news 2026-12-08](https://github.com/YanTKYS/news-watch/commit/fa3e3dda94ab67560c320941994293cf8ec337f6) |
+| news-watch | 2026-12-09 | direct commit | [`4c20315` chore: collect news 2026-12-09](https://github.com/YanTKYS/news-watch/commit/4c20315f0c4a328704d8848090917837a038be98) |
 | nonpaper | 2026-11-27 | PR | [#22 ライセンス整備：自作部分にMIT Licenseを付与](https://github.com/YanTKYS/nonpaper/pull/22) |
 | pdfengine | 2026-11-04 | PR | [#123 編集の方式の比較PoC：stateless redaction＋段落再描画の実測（Issue #122）](https://github.com/YanTKYS/pdfengine/pull/123) |
 | proxypac | 2026-12-01 | PR | [#11 型と彩（N案）Skillの独立適用検証：iProxypac](https://github.com/YanTKYS/proxypac/pull/11) |
