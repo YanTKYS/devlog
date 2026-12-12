@@ -6,7 +6,7 @@
 
 | Repository | 最新記録 | 種別 | 内容 |
 | --- | --- | --- | --- |
-| benri | 2026-12-03 | PR | [#174 PDF簡易操作：日本語CIDフォントの文字が画像変換時に欠落する問題を修正（PDF.jsのCMap同梱・設定）](https://github.com/YanTKYS/benri/pull/174) |
+| benri | 2026-12-11 | PR | [#186 docs: 公開準備の事前調査報告（Private→Public移行可否） Refs #185](https://github.com/YanTKYS/benri/pull/186) |
 | chouseisan | 2026-12-07 | PR | [#35 HTTP環境でもイベント共有URLをコピーボタンでコピーできるようにする](https://github.com/YanTKYS/chouseisan/pull/35) |
 | clock | 2026-12-06 | PR | [#41 設定画面の標準dialog化とキーボード操作の整理](https://github.com/YanTKYS/clock/pull/41) |
 | desknets_noticer | 2026-08-25 | PR | [#6 Refactor documentation and code comments for clarity](https://github.com/YanTKYS/desknets_noticer/pull/6) |
@@ -22,7 +22,7 @@
 | markdownutil | 2026-12-08 | PR | [#50 v0.9.0：スライド背景画像のファイル選択・設定](https://github.com/YanTKYS/markdownutil/pull/50) |
 | markdown-library | 2026-11-29 | PR | [#13 README整備：利用・登録・管理手順の整理 (#12)](https://github.com/YanTKYS/markdown-library/pull/13) |
 | nestsuite | 2026-08-25 | PR | [#611 v2.26.1: Consolidate documentation and remove version-specific comments](https://github.com/YanTKYS/nestsuite/pull/611) |
-| news-watch | 2026-12-10 | direct commit | [`fd12d9d` chore: collect news 2026-12-10](https://github.com/YanTKYS/news-watch/commit/fd12d9d97dfea87ff4cfac14cf488fab2ab22c1c) |
+| news-watch | 2026-12-11 | direct commit | [`9943aa7` chore: collect news 2026-12-11](https://github.com/YanTKYS/news-watch/commit/9943aa71d117df15f221c211657b3eec0835c27b) |
 | nonpaper | 2026-11-27 | PR | [#22 ライセンス整備：自作部分にMIT Licenseを付与](https://github.com/YanTKYS/nonpaper/pull/22) |
 | pdfengine | 2026-11-04 | PR | [#123 編集の方式の比較PoC：stateless redaction＋段落再描画の実測（Issue #122）](https://github.com/YanTKYS/pdfengine/pull/123) |
 | proxypac | 2026-12-01 | PR | [#11 型と彩（N案）Skillの独立適用検証：iProxypac](https://github.com/YanTKYS/proxypac/pull/11) |
