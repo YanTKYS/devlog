@@ -1,27 +1,35 @@
-/* devlog viewer styles.
+/* devlog viewer styles: the standard theme applies "潮の輪郭" (itoman-shio-ui).
  *
- * Tokens follow the Digital Agency design system (DADS): neutral solid-gray
- * scale, blue-900 key/link color, 4/8px radii, 4px-based spacing, 16px body
- * text at a 1.7 line height, two font weights (400 / 700) and a black focus
- * ring with a yellow-300 gap. Values come from @digital-go-jp/design-tokens.
- * DADS defines no dark theme, so the dark values reuse the same neutral
- * scale and the lighter blue steps. No webfonts are loaded; Noto Sans JP is
- * used when installed, otherwise the platform Japanese UI font. */
+ * Design rules come from the Skill itoman-shio-ui, commit
+ * 819bbd9ea59f9cebff43eb96f8efb9d92a2c00a9 (MIT License, itoman-design):
+ * records are read along a time axis. A purple vertical line is the axis,
+ * circles mark each date, the date is a bold monospaced numeral, and the
+ * entries of one date sit under it, separated by thin lines. Key color
+ * #484572, text #2b294a, ground #f3f2fa, support color #edb87d (used only as
+ * the focus-ring gap, never as the sole carrier of a state). The OS dark
+ * setting is followed with the same hues, lightened. The shoreline theme
+ * (k-shoreline.css) is untouched and overrides these tokens.
+ *
+ * Spacing, radii and type scale keep the earlier DADS-based values (16px body
+ * text at a 1.7 line height, 4px-based spacing, two font weights). No
+ * webfonts are loaded; Noto Sans JP is used when installed, otherwise the
+ * platform Japanese UI font. */
 :root {
   color-scheme: light dark;
 
-  --bg: #fff;
-  --text: #1a1a1a;            /* solid-gray-900 */
-  --text-sub: #4d4d4d;        /* solid-gray-700 */
-  --border: #b3b3b3;          /* solid-gray-300: dividers and card outlines */
-  --border-control: #767676;  /* solid-gray-536: form controls (>= 4.5:1) */
-  --hover-bg: #f2f2f2;        /* solid-gray-50 */
-  --link: #0017c1;            /* blue-900 */
-  --link-hover: #00118f;      /* blue-1000 */
+  --bg: #f3f2fa;
+  --text: #2b294a;
+  --text-sub: #55537a;        /* 6.5:1 on --bg */
+  --border: #c8c6e0;          /* dividers and card outlines */
+  --border-control: #7673a3;  /* form controls (3:1+ on --bg and --hover-bg) */
+  --hover-bg: #e6e4f3;
+  --link: #484572;            /* key color */
+  --link-hover: #2b294a;
   --on-key: #fff;
-  --focus-ring: #000;
-  --focus-gap: #ffd43d;       /* yellow-300 */
-  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M3 6l5 5 5-5' fill='none' stroke='%231a1a1a' stroke-width='2'/%3E%3C/svg%3E");
+  --focus-ring: #2b294a;
+  --focus-gap: #edb87d;       /* support color */
+  --tl-line: #484572;         /* time axis (timeline rules only) */
+  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M3 6l5 5 5-5' fill='none' stroke='%232b294a' stroke-width='2'/%3E%3C/svg%3E");
 
   --font-sans: "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Hiragino Sans",
     "Hiragino Kaku Gothic ProN", "Yu Gothic UI", Meiryo, sans-serif;
@@ -33,17 +41,18 @@
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #1a1a1a;
-    --text: #f2f2f2;
-    --text-sub: #b3b3b3;
-    --border: #4d4d4d;
-    --border-control: #949494;
-    --hover-bg: #333;
-    --link: #9db7f9;          /* blue-300 */
-    --link-hover: #c5d7fb;    /* blue-200 */
-    --on-key: #1a1a1a;
-    --focus-ring: #fff;
-    --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M3 6l5 5 5-5' fill='none' stroke='%23f2f2f2' stroke-width='2'/%3E%3C/svg%3E");
+    --bg: #1c1b2f;
+    --text: #ecebf7;
+    --text-sub: #b5b3d6;
+    --border: #3d3b63;
+    --border-control: #8a87b8;
+    --hover-bg: #2a2848;
+    --link: #bdbaf0;
+    --link-hover: #dcdaf8;
+    --on-key: #1c1b2f;
+    --focus-ring: #f3f2fa;
+    --tl-line: #8f8cc4;
+    --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M3 6l5 5 5-5' fill='none' stroke='%23ecebf7' stroke-width='2'/%3E%3C/svg%3E");
   }
 }
 
@@ -240,13 +249,99 @@ a.card:focus-visible { border-radius: var(--radius-sm); }
 .doc .align-center { text-align: center; }
 .doc .align-right { text-align: right; }
 
+/* Time axis ("潮の輪郭"): a date's heading, a purple vertical line with a
+ * circle at the date, and that date's entries in a list beside the line.
+ * Entries of the same date are separated by thin lines. The DOM is
+ * section.tl-group > h2 (date) + ol.log-list > li, so the order reads without the
+ * line. The shoreline theme keeps its own card layout: every rule that
+ * changes the look is scoped to the standard theme. */
+.log-list { list-style: none; margin: 0; padding: 0; }
+.log-list > li { display: flex; min-width: 0; }
+.log-list > li > .card { flex: 1 1 auto; }
+/* The single-day (today / yesterday) heading keeps the gap it had above it. */
+.tl-group:not(.day) > .day-title { margin-top: var(--space-4); }
+
+:root:not([data-theme="shore"]) .tl-group {
+  display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); margin-bottom: 0;
+}
+:root:not([data-theme="shore"]) .day-title {
+  display: block; position: relative; margin: 0; padding: var(--space-3) 28px 0 0;
+  border-bottom: 0; text-align: right;
+  font: 700 1.125rem/1.5 var(--font-mono); font-variant-numeric: tabular-nums;
+}
+:root:not([data-theme="shore"]) .day-title time { display: block; }
+:root:not([data-theme="shore"]) .day-count { display: block; font: 400 .875rem/1.5 var(--font-sans); }
+/* The circle marks the date on the line (border color is kept in forced-colors mode). */
+:root:not([data-theme="shore"]) .day-title::after {
+  content: ""; position: absolute; right: -8px; top: calc(var(--space-3) + .75em - 7px);
+  width: 14px; height: 14px; border-radius: 50%;
+  background: var(--tl-line); border: 2px solid var(--tl-line); box-shadow: 0 0 0 3px var(--bg);
+}
+:root:not([data-theme="shore"]) .log-list {
+  display: block; border-left: 2px solid var(--tl-line); padding: 0 0 var(--space-5);
+}
+:root:not([data-theme="shore"]) .tl-group:last-child .log-list { padding-bottom: var(--space-3); }
+:root:not([data-theme="shore"]) .log-list > li { display: block; }
+:root:not([data-theme="shore"]) .log-list > li + li { border-top: 1px solid var(--border); }
+:root:not([data-theme="shore"]) .log-list .card {
+  height: 100%; padding: var(--space-3); border: 0; border-radius: 0; background: transparent;
+}
+:root:not([data-theme="shore"]) .log-list .card:not(.card-empty):hover { background: var(--hover-bg); }
+:root:not([data-theme="shore"]) .log-list a.card:focus-visible { border-radius: 0; outline-offset: -4px; box-shadow: inset 0 0 0 2px var(--focus-gap); }
+
+/* Wide: one row per entry (repository, title, kind, identifier, link). */
+@media (min-width: 760px) {
+  :root:not([data-theme="shore"]) .log-list .card {
+    display: grid; grid-template-columns: 9rem minmax(0, 1fr) 8rem 6.5rem 1.5rem;
+    column-gap: var(--space-3); align-items: baseline;
+  }
+  :root:not([data-theme="shore"]) .log-list .card-head,
+  :root:not([data-theme="shore"]) .log-list .card-foot { display: contents; }
+  :root:not([data-theme="shore"]) .log-list .repo { grid-column: 1; }
+  :root:not([data-theme="shore"]) .log-list .title { grid-column: 2; }
+  :root:not([data-theme="shore"]) .log-list .badge { grid-column: 3; justify-self: start; }
+  :root:not([data-theme="shore"]) .log-list .ident { grid-column: 4; justify-self: end; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+  :root:not([data-theme="shore"]) .log-list .ext { grid-column: 5; margin-left: 0; justify-self: end; }
+  :root:not([data-theme="shore"]) .log-list .repo, 
+  :root:not([data-theme="shore"]) .log-list .title,
+  :root:not([data-theme="shore"]) .log-list .badge,
+  :root:not([data-theme="shore"]) .log-list .ident,
+  :root:not([data-theme="shore"]) .log-list .ext { grid-row: 1; }
+}
+
+/* Narrow: the date moves above its entries and the line gets thinner, so the
+ * text keeps the width. */
+@media (max-width: 759px) {
+  :root:not([data-theme="shore"]) .tl-group { grid-template-columns: minmax(0, 1fr); }
+  :root:not([data-theme="shore"]) .day-title {
+    display: flex; align-items: baseline; gap: var(--space-2); padding: var(--space-3) 0 0 24px; text-align: left;
+  }
+  :root:not([data-theme="shore"]) .day-title time,
+  :root:not([data-theme="shore"]) .day-count { display: inline; }
+  :root:not([data-theme="shore"]) .day-title::after {
+    left: 0; right: auto; top: calc(var(--space-3) + .75em - 5.5px);
+    width: 11px; height: 11px; border-width: 2px;
+  }
+  :root:not([data-theme="shore"]) .log-list { margin-left: 5px; border-left-width: 1px; padding-bottom: var(--space-4); }
+  :root:not([data-theme="shore"]) .log-list .card { padding: var(--space-3) 0 var(--space-3) var(--space-3); }
+}
+
+/* Explains what the axis is; the viewer never invents a time of day. */
+.axis-note { margin: calc(-1 * var(--space-2)) 0 var(--space-3); font-size: .875rem; line-height: 1.7; color: var(--text-sub); }
+
+@media (forced-colors: active) {
+  :root:not([data-theme="shore"]) .day-title::after { background: CanvasText; border-color: CanvasText; forced-color-adjust: none; }
+  :root:not([data-theme="shore"]) .log-list { border-left-color: CanvasText; }
+}
+
 @media (max-width: 480px) {
   .doc .md-h1 { font-size: 1.5rem; }
   .doc .md-h2 { font-size: 1.25rem; }
   .doc .md-h3 { font-size: 1.125rem; }
   h1 { font-size: 1.25rem; }
   .controls select { flex: 1 1 calc(50% - 8px); }
-  .controls select[aria-label="リポジトリ"] { flex-basis: 100%; }  /* long option text */
+  .controls select[aria-label="リポジトリ"],
+  .controls select[aria-label="並び順"] { flex-basis: 100%; }  /* long option text */
   /* Four tabs do not fit on one line at phone widths; a 2 x 2 grid keeps
    * every tab visible instead of hiding the last one off-screen. */
   .tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); overflow-x: visible; }

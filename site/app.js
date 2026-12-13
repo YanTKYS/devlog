@@ -80,10 +80,34 @@
     return node;
   }
 
-  function cardGrid(records, opts) {
-    var grid = el("div", { class: "grid" });
-    records.forEach(function (r) { grid.appendChild(card(r, opts)); });
-    return grid;
+  /* The entries of one date, in logged order, as an ordered list. The time
+   * axis drawn by style.css is decoration only: the list alone reads in order. */
+  function logList(records, label) {
+    var list = el("ol", { "class": "grid log-list", "aria-label": label });
+    records.forEach(function (r) { list.appendChild(el("li", null, [card(r)])); });
+    return list;
+  }
+
+  /* A date group: the date (with its count) heads the entries recorded on it.
+   * "day" is the grouping the recent tab already used (the shoreline theme
+   * styles it); "tl-group" is the time axis layout of the standard theme. */
+  function daySection(date, records, opts) {
+    var o = opts || {};
+    var text = o.fullDate ? L.formatFullDay(date) : L.formatDay(date);
+    return el("section", { "class": (o.plain ? "" : "day ") + "tl-group" }, [
+      el("h2", { "class": "day-title" }, [
+        el("time", { datetime: date, text: text }),
+        el("span", { "class": "day-count", text: records.length + "件" })
+      ]),
+      records.length ? logList(records, L.formatFullDay(date) + "の記録")
+        : el("div", { "class": "log-list log-empty" }, [o.empty])
+    ]);
+  }
+
+  /* What the axis is. Records carry a JST date only, never a time of day. */
+  function axisNote(order) {
+    return "並びは記録日（JST）の" + (order === "asc" ? "古い順" : "新しい順") +
+      "です。同じ日の記録は収集ログの記載順で、時刻は記録されていません。";
   }
 
   /* ---------- tab 1: recent ---------- */
@@ -106,9 +130,10 @@
       data.repositories.map(function (r) { return { value: r.name, label: r.name }; }));
     var typeOpts = [{ value: "", label: "すべての種別" }].concat(
       ["pr", "release", "commit"].map(function (t) { return { value: t, label: L.typeLabel(t) }; }));
-    var orderOpts = [{ value: "desc", label: "新しい順" }, { value: "asc", label: "古い順" }];
+    var orderOpts = [{ value: "desc", label: "記録日が新しい順" }, { value: "asc", label: "記録日が古い順" }];
 
     var summary = el("p", { class: "summary", role: "status" });
+    var axis = el("p", { class: "axis-note" });
     var results = el("div", { class: "results" });
 
     function update() {
@@ -116,9 +141,10 @@
       var shown = L.sortByDate(
         L.filterRecords(data.records, { month: state.month, repo: state.repo, type: state.type }),
         state.order);
-      var text = L.formatMonth(state.month) + "：" + shown.length + "件";
+      var text = L.formatMonth(state.month) + "（記録日・月単位）：" + shown.length + "件";
       if (shown.length !== inMonth.length) text += "（この月の全体 " + inMonth.length + "件）";
       summary.textContent = text;
+      axis.textContent = axisNote(state.order);
       results.textContent = "";
       if (!shown.length) {
         var reset = el("button", { type: "button", "class": "link-button", text: "絞り込みを解除" });
@@ -129,13 +155,7 @@
         return;
       }
       L.groupByDate(shown).forEach(function (g) {
-        results.appendChild(el("section", { class: "day" }, [
-          el("h2", { class: "day-title" }, [
-            el("span", { text: L.formatDay(g.date) }),
-            el("span", { class: "day-count", text: g.records.length + "件" })
-          ]),
-          cardGrid(g.records)
-        ]));
+        results.appendChild(daySection(g.date, g.records));
       });
     }
 
@@ -149,6 +169,7 @@
       select("並び順", orderOpts, state.order, change("order"))
     ]));
     panel.appendChild(summary);
+    panel.appendChild(axis);
     panel.appendChild(results);
     update();
   }
@@ -167,16 +188,11 @@
       });
       var records = L.recordsOnDate(data.records, date);
       results.textContent = "";
-      results.appendChild(el("h2", { class: "day-title" }, [
-        el("span", { text: L.formatFullDay(date) }),
-        el("span", { class: "day-count", text: records.length + "件" })
-      ]));
-      if (!records.length) {
-        results.appendChild(stateBox("この日の記録はありません",
-          "最後の収集時点（" + data.collected.today + "）までに収集された記録がありません。"));
-        return;
-      }
-      results.appendChild(cardGrid(records));
+      results.appendChild(daySection(date, records, {
+        fullDate: true, plain: true,
+        empty: records.length ? null : stateBox("この日の記録はありません",
+          "最後の収集時点（" + data.collected.today + "）までに収集された記録がありません。")
+      }));
     }
 
     [["today", "今日"], ["yesterday", "昨日"]].forEach(function (d) {
@@ -189,7 +205,8 @@
     });
     panel.appendChild(segment);
     panel.appendChild(el("p", { class: "notice",
-      text: "最後の収集時点（" + data.collected.today + " JST）までの記録です。GitHub 上のリアルタイムの活動ではありません。" }));
+      text: "最後の収集時点（" + data.collected.today + " JST）までの記録です。GitHub 上のリアルタイムの活動ではありません。" +
+        "同じ日の記録は収集ログの記載順で、時刻は記録されていません。" }));
     panel.appendChild(results);
     update();
   }
