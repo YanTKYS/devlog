@@ -1,57 +1,31 @@
 <!-- このファイルは自動生成されます。手で編集しないでください。 -->
 
-# Today - 2026-12-13
+# Today - 2026-12-14
 
-### chouseisan
+### giin_iinkai
 
-- PR #37 [検証] 出欠一覧と回答欄に「菊畑の灯り」を適用（独立適用検証・第2弾）
+- PR #10 README.md・CHANGELOG.mdの整備（稼働版整合を起点とする）
   - merged
-  - https://github.com/YanTKYS/chouseisan/pull/37
+  - https://github.com/YanTKYS/giin_iinkai/pull/10
 
-### clock
-
-- PR #43 [独立適用検証・第4弾] 大綱をタイマー設定の時間と開始時刻に適用
+- PR #8 稼働中バージョンへの整合（初回コミット 24527f7 の復元）
   - merged
-  - https://github.com/YanTKYS/clock/pull/43
+  - https://github.com/YanTKYS/giin_iinkai/pull/8
 
-### devlog
+### giin_zaiseki
 
-- PR #36 [独立適用検証] 潮の輪郭を開発ログの閲覧UIに適用
+- PR #13 display2.html：表示選択パネルで議員名のHTMLタグが露出する不具合を修正
   - merged
-  - https://github.com/YanTKYS/devlog/pull/36
+  - https://github.com/YanTKYS/giin_zaiseki/pull/13
 
-### kanban
-
-- PR #24 [独立適用検証・第3弾] 琉球ガラスの器をKanbanの進捗表示に適用
+- PR #11 README.md・CHANGELOG.mdの整備（稼働版整合を起点とする）
   - merged
-  - https://github.com/YanTKYS/kanban/pull/24
+  - https://github.com/YanTKYS/giin_zaiseki/pull/11
 
-### markdown-library
-
-- PR #17 [独立適用検証・第2弾] ミーカガンを一覧・検索・詳細に適用し、文字拡大と高コントラストを追加
+- PR #9 display2.html：議員・お知らせの表示選択モードを試作
   - merged
-  - https://github.com/YanTKYS/markdown-library/pull/17
+  - https://github.com/YanTKYS/giin_zaiseki/pull/9
 
-### markdownutil
-
-- PR #52 ヘルプの「文書」「スライド」の案内のそばにサンプルと早見表の入口を置き、サンプルの参照元を表示する（#51）
+- PR #7 稼働中バージョンへの整合（初回コミット 707cecd の内容を履歴保持で復元）
   - merged
-  - https://github.com/YanTKYS/markdownutil/pull/52
-
-### news-watch
-
-- PR #44 [独立適用検証・第3弾] 祈りの丘を週刊・月刊レビューの閲覧UIに適用
-  - merged
-  - https://github.com/YanTKYS/news-watch/pull/44
-
-### nonpaper
-
-- PR #24 [独立適用検証・第2弾] 青紋を会議作成・資料登録の操作UIに適用
-  - merged
-  - https://github.com/YanTKYS/nonpaper/pull/24
-
-### signage
-
-- PR #45 [独立適用検証・第2弾] うみふぞーを複数シーン編集の操作UIに適用
-  - merged
-  - https://github.com/YanTKYS/signage/pull/45
+  - https://github.com/YanTKYS/giin_zaiseki/pull/7
