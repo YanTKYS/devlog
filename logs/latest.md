@@ -6,14 +6,14 @@
 
 | Repository | 最新記録 | 種別 | 内容 |
 | --- | --- | --- | --- |
-| benri | 2026-12-11 | PR | [#186 docs: 公開準備の事前調査報告（Private→Public移行可否） Refs #185](https://github.com/YanTKYS/benri/pull/186) |
-| chouseisan | 2026-12-13 | PR | [#37 \[検証\] 出欠一覧と回答欄に「菊畑の灯り」を適用（独立適用検証・第2弾）](https://github.com/YanTKYS/chouseisan/pull/37) |
+| benri | 2026-12-15 | PR | [#188 docs: 開発文書5件の棚卸しとUI/UX提案の追加（2026-12-15）](https://github.com/YanTKYS/benri/pull/188) |
+| chouseisan | 2026-12-15 | PR | [#39 イベント作成時に主催者コメントを任意入力できるようにする](https://github.com/YanTKYS/chouseisan/pull/39) |
 | clock | 2026-12-13 | PR | [#43 \[独立適用検証・第4弾\] 大綱をタイマー設定の時間と開始時刻に適用](https://github.com/YanTKYS/clock/pull/43) |
 | desknets_noticer | 2026-12-13 | PR | [#8 設定画面にデザイン案「美々の水平線」を適用する](https://github.com/YanTKYS/desknets_noticer/pull/8) |
 | devlog | 2026-12-13 | PR | [#36 \[独立適用検証\] 潮の輪郭を開発ログの閲覧UIに適用](https://github.com/YanTKYS/devlog/pull/36) |
 | fusen | 2026-12-06 | PR | [#17 付箋の色変更を標準ボタンにし、ツールのキーボード操作を妨げない](https://github.com/YanTKYS/fusen/pull/17) |
 | giin_iinkai | 2026-12-14 | PR | [#8 稼働中バージョンへの整合（初回コミット 24527f7 の復元）](https://github.com/YanTKYS/giin_iinkai/pull/8) |
-| giin_zaiseki | 2026-12-14 | PR | [#7 稼働中バージョンへの整合（初回コミット 707cecd の内容を履歴保持で復元）](https://github.com/YanTKYS/giin_zaiseki/pull/7) |
+| giin_zaiseki | 2026-12-15 | PR | [#15 display.html / display2.html：狭い画面での凡例・お知らせのレイアウト崩れを改善](https://github.com/YanTKYS/giin_zaiseki/pull/15) |
 | idontlovepdf | 2026-12-13 | PR | [#13 糸満意匠室「荒崎の先端」を適用し、編集の道のりを表示する（#12）](https://github.com/YanTKYS/idontlovepdf/pull/13) |
 | idontlovepdf-engine | 2026-09-06 | PR | [#32 Implement sparse TrueType font subsetting for fallback fonts](https://github.com/YanTKYS/idontlovepdf-engine/pull/32) |
 | kanban | 2026-12-13 | PR | [#24 \[独立適用検証・第3弾\] 琉球ガラスの器をKanbanの進捗表示に適用](https://github.com/YanTKYS/kanban/pull/24) |
@@ -22,7 +22,7 @@
 | markdownutil | 2026-12-13 | PR | [#52 ヘルプの「文書」「スライド」の案内のそばにサンプルと早見表の入口を置き、サンプルの参照元を表示する（#51）](https://github.com/YanTKYS/markdownutil/pull/52) |
 | markdown-library | 2026-12-13 | PR | [#19 検索条件に「海ぶどうの房」を検証適用（Issue #18）](https://github.com/YanTKYS/markdown-library/pull/19) |
 | nestsuite | 2026-08-25 | PR | [#611 v2.26.1: Consolidate documentation and remove version-specific comments](https://github.com/YanTKYS/nestsuite/pull/611) |
-| news-watch | 2026-12-13 | PR | [#44 \[独立適用検証・第3弾\] 祈りの丘を週刊・月刊レビューの閲覧UIに適用](https://github.com/YanTKYS/news-watch/pull/44) |
+| news-watch | 2026-12-14 | direct commit | [`dbec546` chore: collect news 2026-12-14](https://github.com/YanTKYS/news-watch/commit/dbec5463703f8fac847630f3a6d6620e071b8567) |
 | nonpaper | 2026-12-13 | PR | [#24 \[独立適用検証・第2弾\] 青紋を会議作成・資料登録の操作UIに適用](https://github.com/YanTKYS/nonpaper/pull/24) |
 | pdfengine | 2026-11-04 | PR | [#123 編集の方式の比較PoC：stateless redaction＋段落再描画の実測（Issue #122）](https://github.com/YanTKYS/pdfengine/pull/123) |
 | proxypac | 2026-12-01 | PR | [#11 型と彩（N案）Skillの独立適用検証：iProxypac](https://github.com/YanTKYS/proxypac/pull/11) |
