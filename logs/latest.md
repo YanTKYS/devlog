@@ -22,7 +22,7 @@
 | markdownutil | 2026-12-13 | PR | [#52 ヘルプの「文書」「スライド」の案内のそばにサンプルと早見表の入口を置き、サンプルの参照元を表示する（#51）](https://github.com/YanTKYS/markdownutil/pull/52) |
 | markdown-library | 2026-12-13 | PR | [#19 検索条件に「海ぶどうの房」を検証適用（Issue #18）](https://github.com/YanTKYS/markdown-library/pull/19) |
 | nestsuite | 2026-08-25 | PR | [#611 v2.26.1: Consolidate documentation and remove version-specific comments](https://github.com/YanTKYS/nestsuite/pull/611) |
-| news-watch | 2026-12-16 | direct commit | [`b93837b` chore: collect news 2026-12-16](https://github.com/YanTKYS/news-watch/commit/b93837b20f573ec4e912b0dd7b0dee836a036a62) |
+| news-watch | 2026-12-16 | direct commit | [`a6e1838` chore: collect news 2026-12-16](https://github.com/YanTKYS/news-watch/commit/a6e18385177dae37feda6e87b0d886fdf4a0e858) |
 | nonpaper | 2026-12-13 | PR | [#24 \[独立適用検証・第2弾\] 青紋を会議作成・資料登録の操作UIに適用](https://github.com/YanTKYS/nonpaper/pull/24) |
 | pdfengine | 2026-11-04 | PR | [#123 編集の方式の比較PoC：stateless redaction＋段落再描画の実測（Issue #122）](https://github.com/YanTKYS/pdfengine/pull/123) |
 | proxypac | 2026-12-01 | PR | [#11 型と彩（N案）Skillの独立適用検証：iProxypac](https://github.com/YanTKYS/proxypac/pull/11) |
