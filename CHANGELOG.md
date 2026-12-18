@@ -12,6 +12,7 @@ devlog 自体（ログの収集・生成、閲覧UI、運用、デザイン）�
 
 ## 2026-12
 
+- **2026-12-18** 収集対象から private リポジトリ4件を除外し、収集対象を public のみとした。devlog が公開リポジトリで、収集結果を `logs/` にコミットするため。過去の月別ログは当時の記録として残す。今後の追加時は公開状態を確認する（[運用ガイド](docs/operations.md)、Issue [#39](https://github.com/YanTKYS/devlog/issues/39)）
 - **2026-12-18** AI エージェント向けの最低限のルールを、ルートの [AGENTS.md](AGENTS.md) にまとめた。ログと派生ファイルの区別、収集対象と公開対象の分離、公開ノートの追加手順などを、詳細の正本へのリンクとともに記す（Issue [#37](https://github.com/YanTKYS/devlog/issues/37)）
 
 ## 2026-11

@@ -7,7 +7,9 @@
 ### 収集対象を追加する
 
 [config/repositories.yml](../config/repositories.yml) の `repositories:` に、
-`owner/repo` 形式で1行追加します。private リポジトリは、次のトークンの対象にも含めてください。
+`owner/repo` 形式で1行追加します。**収集対象は public リポジトリだけです。** devlog 自体が公開リポジトリで、
+収集結果を `logs/` にコミットするため、private リポジトリは追加しません。追加する前に、GitHub 上で
+公開状態（public）を確認してください。
 
 ### 読み取り用トークンを設定する
 
@@ -24,7 +26,7 @@ devlog リポジトリの Settings → Secrets and variables → Actions に、
 収集用トークンに書き込み権限は不要です。トークンをファイルやコミットに含めないでください。
 
 未設定の場合、[収集ワークフロー](../.github/workflows/collect.yml) は自動提供の
-`GITHUB_TOKEN` を使います。他の private リポジトリの取得には、そのリポジトリを対象にした
+`GITHUB_TOKEN` を使います。他のリポジトリの取得には、そのリポジトリを対象にした
 `DEVLOG_READ_TOKEN` が必要です。
 
 ## 定期実行・手動実行・バックフィル
@@ -52,6 +54,7 @@ GitHub Actions の **Collect devlog** が毎日 JST 06:00（UTC 21:00）に、�
 掲載するときは `owner/repo` 形式で1行追加します。**private リポジトリは追加しないでください。**
 追加するとタイトル・URL が公開されます。この設定はサイト生成時の絞り込みであり、
 収集対象やリポジトリ内の `logs/` の内容を変更・秘匿するものではありません。
+収集対象は `config/repositories.yml` の段階で public のみにします。
 
 ### 公開するノート
 

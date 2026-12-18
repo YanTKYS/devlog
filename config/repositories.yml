@@ -3,19 +3,17 @@
 # 新しいリポジトリを追加するときは、下の `repositories:` リストに
 # `owner/repo` の形式で1行追記するだけで構いません。
 #
-# 収集対象にするには、対象リポジトリが public であるか、あるいは
-# DEVLOG_READ_TOKEN (Secrets) の Fine-grained PAT がそのリポジトリへの
-# 読み取りアクセス権を持っている必要があります。設定方法は README を参照。
+# 収集対象は public リポジトリだけにします。devlog 自体が公開リポジトリで、
+# 収集結果を logs/ にコミットするためです。追加する前に、GitHub 上で
+# 公開状態（public）を確認してください。private は追加しません。
+# 設定方法は docs/operations.md を参照。
 
 repositories:
-  - YanTKYS/benri
   - YanTKYS/chouseisan
   - YanTKYS/clock
   - YanTKYS/desknets_noticer
   - YanTKYS/devlog
   - YanTKYS/fusen
-  - YanTKYS/giin_iinkai
-  - YanTKYS/giin_zaiseki
   - YanTKYS/idontlovepdf
   - YanTKYS/idontlovepdf-engine
   - YanTKYS/kanban
@@ -28,7 +26,6 @@ repositories:
   - YanTKYS/nonpaper
   - YanTKYS/pdfengine
   - YanTKYS/proxypac
-  - YanTKYS/quotaplayer
   - YanTKYS/signage
   - YanTKYS/since
   - YanTKYS/sheltermatch
