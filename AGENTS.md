@@ -10,8 +10,10 @@ devlog（複数リポジトリの開発記録を自動収集し、GitHub Pages �
 
 ## 収集対象と公開対象
 
-- 収集対象（[config/repositories.yml](./config/repositories.yml)）と Pages の公開対象（[config/pages.yml](./config/pages.yml)）は別の設定です。指示なく、どちらの範囲も変更しません。
-- GitHub Pages は公開サイトです。`config/pages.yml` に private リポジトリを追加せず、非公開リポジトリの名前・内容や秘密情報（トークンなど）を、サイト・公開ノート・コミットに含めません。
+- 収集対象（[config/repositories.yml](./config/repositories.yml)）と Pages の公開対象（[config/pages.yml](./config/pages.yml)）は別の設定です。指示なく、どちらの範囲も、既存の収集方式も変更しません。
+- 秘密情報（トークンなど）は一切コミットしません。
+- GitHub Pages は公開サイトで、devlog リポジトリ自体も公開されています。非公開リポジトリの情報を、公開ページ・公開ノート・公開リポジトリ（コミットする `logs/` を含む）へ流出させません。
+- `config/pages.yml` に private リポジトリを追加しません。この設定は公開ページの絞り込みで、`logs/` の内容は制限しません。
 - ノートは `scripts/build_site.py` の `PUBLIC_NOTES` に載せたものだけを公開します。追加時は `.github/workflows/pages.yml` の `paths` も更新します（手順は運用ガイド）。`notes/` と `data/deepresearch/` を丸ごと公開しません。
 
 ## 進め方
