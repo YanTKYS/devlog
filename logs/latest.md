@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | chouseisan | 2026-12-17 | PR | [#49 開発ルールをAGENTS.mdに明文化し、faviconを追加する（Issue #48）](https://github.com/YanTKYS/chouseisan/pull/49) |
 | clock | 2026-12-13 | PR | [#43 \[独立適用検証・第4弾\] 大綱をタイマー設定の時間と開始時刻に適用](https://github.com/YanTKYS/clock/pull/43) |
-| desknets_noticer | 2026-12-13 | PR | [#8 設定画面にデザイン案「美々の水平線」を適用する](https://github.com/YanTKYS/desknets_noticer/pull/8) |
+| desknets-noticer | 2026-12-13 | PR | [#8 設定画面にデザイン案「美々の水平線」を適用する](https://github.com/YanTKYS/desknets-noticer/pull/8) |
 | devlog | 2026-12-13 | PR | [#36 \[独立適用検証\] 潮の輪郭を開発ログの閲覧UIに適用](https://github.com/YanTKYS/devlog/pull/36) |
 | fusen | 2026-12-06 | PR | [#17 付箋の色変更を標準ボタンにし、ツールのキーボード操作を妨げない](https://github.com/YanTKYS/fusen/pull/17) |
 | idontlovepdf | 2026-12-13 | PR | [#13 糸満意匠室「荒崎の先端」を適用し、編集の道のりを表示する（#12）](https://github.com/YanTKYS/idontlovepdf/pull/13) |
