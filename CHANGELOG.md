@@ -12,6 +12,7 @@ devlog 自体（ログの収集・生成、閲覧UI、運用、デザイン）�
 
 ## 2026-12
 
+- **2026-12-19** 複数リポジトリにまたがる改善の実施記録を `notes/cross-repo/` にまとめ、閲覧UIの「ノート」から読めるようにした。一覧と、GitHub Actions の更新・改名・デザイン Skill の適用・文書整備・UI/UX 評価・テスト保守の6記録を追加した。公開リポジトリの公開情報だけを根拠とする（[一覧](notes/cross-repo/README.md)、Issue [#45](https://github.com/YanTKYS/devlog/issues/45)）
 - **2026-12-19** GitHub Actions の公式Actionを予防保守として更新した（checkout v4→v7、setup-python v5→v7、configure-pages v5→v6、upload-pages-artifact v3→v5、deploy-pages v4→v5）。Pages のビルドジョブでは、push しないため checkout の認証情報を保持しないようにした。実行条件・権限・公開内容は変えていない（Issue [#43](https://github.com/YanTKYS/devlog/issues/43)）
 - **2026-12-18** リポジトリ名の変更（`desknets_noticer` → `desknets-noticer`）に合わせ、収集対象と Pages の公開対象の該当1件を新名称に更新した。収集は URL をキーに重複を防ぐため、旧名で収集済みの9イベントについて、月別ログのリポジトリ見出しとイベント URL だけを一回限りで新名称へ揃え、日付・内容・件数は変えていない。これで再収集時に同じイベントが重複しない（Issue [#41](https://github.com/YanTKYS/devlog/issues/41)）
 - **2026-12-18** 収集対象から private リポジトリ4件を除外し、収集対象を public のみとした。devlog が公開リポジトリで、収集結果を `logs/` にコミットするため。過去の月別ログは当時の記録として残す。今後の追加時は公開状態を確認する（[運用ガイド](docs/operations.md)、Issue [#39](https://github.com/YanTKYS/devlog/issues/39)）

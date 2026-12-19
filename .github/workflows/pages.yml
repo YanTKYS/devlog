@@ -27,6 +27,13 @@ on:
       - "notes/ai-coding-tools.md"
       - "notes/personal-agents.md"
       - "notes/design-skill-reuse.md"
+      - "notes/cross-repo/README.md"
+      - "notes/cross-repo/2026-12-github-actions-maintenance.md"
+      - "notes/cross-repo/2026-12-repository-rename.md"
+      - "notes/cross-repo/2026-11-design-skill-independent-application.md"
+      - "notes/cross-repo/2026-11-readme-changelog-agents.md"
+      - "notes/cross-repo/2026-11-watch-ui-ux-evaluation.md"
+      - "notes/cross-repo/2026-11-test-suite-maintenance.md"
   workflow_dispatch:
 
 permissions:
