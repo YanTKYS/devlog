@@ -19,6 +19,7 @@
 | [logs/](logs/README.md) | 自動収集したログと閲覧用の一覧 |
 | [projects/](projects/README.md) | プロジェクトごとの判断・メモ |
 | [notes/](notes/README.md) | プロジェクト横断の知見・比較資料 |
+| [notes/cross-repo/](notes/cross-repo/README.md) | 複数リポジトリにまたがる改善の実施記録 |
 | [data/deepresearch/](data/deepresearch/) | 調査原文 |
 | [config/](config/) | 収集対象と Pages 公開対象の設定 |
 | [scripts/](scripts/) | ログ収集・サイト生成 |

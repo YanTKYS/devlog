@@ -119,7 +119,8 @@ test("resolveLink: only http(s), mailto and #notes routes become links", () => {
 });
 
 test("published notes: every in-document link resolves to a heading", () => {
-  for (const name of ["free-apis.md", "ai-coding-tools.md", "personal-agents.md", "design-skill-reuse.md"]) {
+  for (const name of ["free-apis.md", "ai-coding-tools.md", "personal-agents.md", "design-skill-reuse.md",
+    ...fs.readdirSync(path.join(__dirname, "..", "notes", "cross-repo")).map((f) => "cross-repo/" + f)]) {
     const src = fs.readFileSync(path.join(__dirname, "..", "notes", name), "utf8");
     const doc = M.parse(src);
     const slugs = new Set(doc.headings.map((h) => h.slug));

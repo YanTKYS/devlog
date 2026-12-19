@@ -73,6 +73,41 @@ PUBLIC_NOTES = (
         "source": "notes/design-skill-reuse.md",
         "description": "独自デザイン「糸の交点」を Agent Skill にし、別の AI が別リポジトリへ適用した PoC の振り返りと次回の手順",
     },
+    {
+        "id": "cross-repo",
+        "source": "notes/cross-repo/README.md",
+        "description": "複数リポジトリにまたがる改善の実施記録の一覧と、記録の目的・書き方・更新方法",
+    },
+    {
+        "id": "cross-repo-github-actions",
+        "source": "notes/cross-repo/2026-12-github-actions-maintenance.md",
+        "description": "公開リポジトリ19件で同日に行った GitHub Actions の依存更新・セキュリティ点検の記録（権限・認証情報・Ubuntu 24.04 固定・残課題）",
+    },
+    {
+        "id": "cross-repo-repository-rename",
+        "source": "notes/cross-repo/2026-12-repository-rename.md",
+        "description": "アンダースコアからハイフンへのリポジトリ名変更と、収集記録の連続性を保った方法",
+    },
+    {
+        "id": "cross-repo-design-skill",
+        "source": "notes/cross-repo/2026-11-design-skill-independent-application.md",
+        "description": "デザイン Skill の独立適用検証が複数リポジトリへ広がった経緯と、適用の取り消し",
+    },
+    {
+        "id": "cross-repo-docs-rules",
+        "source": "notes/cross-repo/2026-11-readme-changelog-agents.md",
+        "description": "README の整理・CHANGELOG の新設・AGENTS.md の明文化を複数リポジトリで進めた記録",
+    },
+    {
+        "id": "cross-repo-watch-ui-ux",
+        "source": "notes/cross-repo/2026-11-watch-ui-ux-evaluation.md",
+        "description": "Watch 系サイトと devlog の UI/UX 横断評価と、採用した改善の実装",
+    },
+    {
+        "id": "cross-repo-test-maintenance",
+        "source": "notes/cross-repo/2026-11-test-suite-maintenance.md",
+        "description": "テスト保守の横断調査と、低価値な検査を整理した公開側の実績",
+    },
 )
 # Where links to unpublished repository files point (the file on GitHub).
 SOURCE_REPOSITORY = os.environ.get("GITHUB_REPOSITORY") or "YanTKYS/devlog"

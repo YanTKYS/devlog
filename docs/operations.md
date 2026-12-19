@@ -59,8 +59,7 @@ GitHub Actions の **Collect devlog** が毎日 JST 06:00（UTC 21:00）に、�
 ### 公開するノート
 
 [scripts/build_site.py](../scripts/build_site.py) の `PUBLIC_NOTES` に列挙されたノートだけを
-公開します。現在の対象は [free-apis.md](../notes/free-apis.md) と
-[ai-coding-tools.md](../notes/ai-coding-tools.md) です。追加時は次の2か所を更新してください。
+公開します。現在の対象は `PUBLIC_NOTES` を参照してください。追加時は次の2か所を更新してください。
 
 1. `PUBLIC_NOTES` に `id`（英小文字とハイフン）・`source`・`description` を追加する。
 2. [.github/workflows/pages.yml](../.github/workflows/pages.yml) の push の `paths` に、
