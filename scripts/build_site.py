@@ -81,7 +81,7 @@ PUBLIC_NOTES = (
     {
         "id": "cross-repo-github-actions",
         "source": "notes/cross-repo/2026-12-github-actions-maintenance.md",
-        "description": "公開リポジトリ19件で同日に行った GitHub Actions の依存更新・セキュリティ点検の記録（権限・認証情報・Ubuntu 24.04 固定・残課題）",
+        "description": "2026-12-19 に公開リポジトリ33件で行った GitHub Actions の依存更新・セキュリティ点検の記録（更新31・ガイド1・点検のみ1。権限・認証情報・Ubuntu 24.04 固定・残課題）",
     },
     {
         "id": "cross-repo-repository-rename",

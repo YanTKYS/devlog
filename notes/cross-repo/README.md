@@ -16,7 +16,7 @@
 
 | 記録 | 時期 | 内容 |
 | --- | --- | --- |
-| [GitHub Actions の依存更新・セキュリティ点検](2026-12-github-actions-maintenance.md) | 2026-12 | 公開19リポジトリで同日に実施した依存更新と点検。権限・認証情報・入力の扱い、Ubuntu 24.04 固定の経緯と残課題 |
+| [GitHub Actions の依存更新・セキュリティ点検](2026-12-github-actions-maintenance.md) | 2026-12 | 公開33リポジトリ（PR33件）の依存更新と点検。更新31・ガイド更新1・点検のみ1に区別し、権限・認証情報・入力の扱い、Ubuntu 24.04 固定の経緯と残課題を整理 |
 | [リポジトリ名のハイフンへの統一](2026-12-repository-rename.md) | 2026-12 | 改名を確認できた2件と、収集記録の連続性を保った方法 |
 | [デザインの Skill 化と独立適用検証](2026-11-design-skill-independent-application.md) | 2026-11〜12 | 独自デザインの Skill を別のリポジトリへ適用した事例の広がりと、適用の取り消し |
 | [README・CHANGELOG・AGENTS.md の整備](2026-11-readme-changelog-agents.md) | 2026-10〜12 | 入口・履歴・AI 向けルールの役割分担と、整備状況 |
