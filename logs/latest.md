@@ -19,7 +19,7 @@
 | markdownutil | 2026-12-18 | PR | [#54 v0.9.1：PPTX出力の軽量化・共通背景のスライドマスター化](https://github.com/YanTKYS/markdownutil/pull/54) |
 | markdown-library | 2026-12-18 | PR | [#21 AGENTS.md に開発時の最低限の固有ルールを明文化する (#20)](https://github.com/YanTKYS/markdown-library/pull/21) |
 | nestsuite | 2026-12-19 | PR | [#614 GitHub Actionsの依存バージョン更新・セキュリティ点検 (#613)](https://github.com/YanTKYS/nestsuite/pull/614) |
-| news-watch | 2026-12-22 | direct commit | [`bb432dc` chore: collect news 2026-12-22](https://github.com/YanTKYS/news-watch/commit/bb432dc9dc176fc2a10148892e862df3fc8af5d1) |
+| news-watch | 2026-12-23 | direct commit | [`4c3e5dc` chore: collect news 2026-12-23](https://github.com/YanTKYS/news-watch/commit/4c3e5dcc226b610396df147265e2d1697b28f8f9) |
 | nonpaper | 2026-12-19 | PR | [#26 ci: GitHub Actionsの依存Actionを更新 (checkout v7 / setup-dotnet v6)](https://github.com/YanTKYS/nonpaper/pull/26) |
 | pdfengine | 2026-11-04 | PR | [#123 編集の方式の比較PoC：stateless redaction＋段落再描画の実測（Issue #122）](https://github.com/YanTKYS/pdfengine/pull/123) |
 | proxypac | 2026-12-19 | PR | [#13 GitHub Actionsの依存バージョン更新（checkout v7、upload-pages-artifact v5）](https://github.com/YanTKYS/proxypac/pull/13) |
