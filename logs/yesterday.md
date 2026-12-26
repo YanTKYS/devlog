@@ -1,9 +1,9 @@
 <!-- このファイルは自動生成されます。手で編集しないでください。 -->
 
-# Yesterday - 2026-12-24
+# Yesterday - 2026-12-25
 
 ### news-watch
 
-- Commit `63eaee3` chore: collect news 2026-12-24
+- Commit `0cc1742` chore: collect news 2026-12-25
   - direct commit
-  - https://github.com/YanTKYS/news-watch/commit/63eaee3776e2665f8f236b04e10e5e2e3443a265
+  - https://github.com/YanTKYS/news-watch/commit/0cc17425ce6966dd922b5764e3d647c3110d45b6
