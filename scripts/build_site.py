@@ -79,6 +79,11 @@ PUBLIC_NOTES = (
         "description": "複数リポジトリにまたがる改善の実施記録の一覧と、記録の目的・書き方・更新方法",
     },
     {
+        "id": "cross-repo-favicon",
+        "source": "notes/cross-repo/2026-12-favicon.md",
+        "description": "GitHub Pages の公開サイト24件の favicon 整備と棚卸しの記録（今回設定12・設定済み10・意図的な空指定1・未設定1）",
+    },
+    {
         "id": "cross-repo-github-actions",
         "source": "notes/cross-repo/2026-12-github-actions-maintenance.md",
         "description": "2026-12-19 に公開リポジトリ33件で行った GitHub Actions の依存更新・セキュリティ点検の記録（更新31・ガイド1・点検のみ1。権限・認証情報・Ubuntu 24.04 固定・残課題）",
