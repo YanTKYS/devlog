@@ -81,7 +81,7 @@ PUBLIC_NOTES = (
     {
         "id": "cross-repo-favicon",
         "source": "notes/cross-repo/2026-12-favicon.md",
-        "description": "GitHub Pages の公開サイト24件の favicon 整備と棚卸しの記録（今回設定12・設定済み10・意図的な空指定1・未設定1）",
+        "description": "GitHub Pages の公開サイト24件の favicon 整備と棚卸しの記録（今回設定14・設定済み10。空指定と外部URL検査、Jekyll テーマでの設定方法）",
     },
     {
         "id": "cross-repo-github-actions",
