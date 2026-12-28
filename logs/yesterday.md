@@ -1,33 +1,99 @@
 <!-- このファイルは自動生成されます。手で編集しないでください。 -->
 
-# Yesterday - 2026-12-26
+# Yesterday - 2026-12-27
 
-### chouseisan
+### clock
 
-- PR #55 保存中の障害から既存データを保護し、更新APIに最小限のCSRF対策を追加する（Issue #54）
+- PR #49 公開サイトにfaviconを設定（Issue #48）
   - merged
-  - https://github.com/YanTKYS/chouseisan/pull/55
+  - https://github.com/YanTKYS/clock/pull/49
+
+### devlog
+
+- PR #50 favicon横断対応の記録を最終結果に更新する（#48）
+  - merged
+  - https://github.com/YanTKYS/devlog/pull/50
+
+- PR #49 公開サイトのfavicon整備と棚卸しを記録する（#48）
+  - merged
+  - https://github.com/YanTKYS/devlog/pull/49
+
+### fusen
+
+- PR #23 公開サイトに付箋モチーフの favicon を追加
+  - merged
+  - https://github.com/YanTKYS/fusen/pull/23
+
+### idontlovepdf
+
+- PR #17 faviconを設定する（SVGをHTML内に埋め込み）
+  - merged
+  - https://github.com/YanTKYS/idontlovepdf/pull/17
+
+### idontlovepdf-engine
+
+- PR #36 公開サイトにfaviconを設定 (#35)
+  - merged
+  - https://github.com/YanTKYS/idontlovepdf-engine/pull/36
+
+### kanban
+
+- PR #30 iKanban.htmlにfaviconを設定 (#29)
+  - merged
+  - https://github.com/YanTKYS/kanban/pull/30
+
+### lgpwmng
+
+- PR #38 公開ドキュメントにfaviconを設定 (#37)
+  - merged
+  - https://github.com/YanTKYS/lgpwmng/pull/38
 
 ### markdownutil
 
-- PR #66 v0.9.6：Marpのバンドルが内包するmarkdown-itを14.4.0へ更新する
+- PR #72 PDF変換で金額・受付番号等が無警告で欠ける不具合を修正する（#71）
   - merged
-  - https://github.com/YanTKYS/markdownutil/pull/66
+  - https://github.com/YanTKYS/markdownutil/pull/72
 
-- PR #64 v0.9.5：markdown-itを更新し、KaTeX指定時の外部フォント参照を取り除く
+- PR #70 公開サイトにfaviconを設定する（#69）
   - merged
-  - https://github.com/YanTKYS/markdownutil/pull/64
+  - https://github.com/YanTKYS/markdownutil/pull/70
 
-- PR #62 v0.9.4：Marp Coreの内包依存を更新し、バンドルを再現できるようにする
+- PR #68 v0.9.7：markdown-itを15.2.2、Marp内包版を14.4.1へ更新する
   - merged
-  - https://github.com/YanTKYS/markdownutil/pull/62
-
-- PR #60 v0.9.3：コード精査の指摘対応（HTML出力の安全性・本文の欠落と書き換えの防止）
-  - merged
-  - https://github.com/YanTKYS/markdownutil/pull/60
+  - https://github.com/YanTKYS/markdownutil/pull/68
 
 ### news-watch
 
-- Commit `835c2a5` chore: collect news 2026-12-26
+- Commit `faa2c65` chore: collect news 2026-12-27
   - direct commit
-  - https://github.com/YanTKYS/news-watch/commit/835c2a5b8a939b39f59b513a16c2233df97df5c3
+  - https://github.com/YanTKYS/news-watch/commit/faa2c650b823f332d634619af21a3f0e4a1dac5b
+
+### pdfengine
+
+- PR #127 依存ライブラリの保守：pypdf 7.4.2・Pillow 13への更新と版の下限の見直し（Issue #126）
+  - merged
+  - https://github.com/YanTKYS/pdfengine/pull/127
+
+### proxypac
+
+- PR #15 公開サイトにfaviconを設定（SVG data URI埋め込み）
+  - merged
+  - https://github.com/YanTKYS/proxypac/pull/15
+
+### signage
+
+- PR #51 公開サイトに favicon を設定（SVG data URI）
+  - merged
+  - https://github.com/YanTKYS/signage/pull/51
+
+### since
+
+- PR #21 公開サイトにfaviconを設定 (#20)
+  - merged
+  - https://github.com/YanTKYS/since/pull/21
+
+### slide
+
+- PR #18 バンドル内包のmarkdown-itを14.4.1へ更新する（#17）
+  - merged
+  - https://github.com/YanTKYS/slide/pull/18
