@@ -79,6 +79,11 @@ PUBLIC_NOTES = (
         "description": "複数リポジトリにまたがる改善の実施記録の一覧と、記録の目的・書き方・更新方法",
     },
     {
+        "id": "cross-repo-release-process",
+        "source": "notes/cross-repo/2026-12-release-process.md",
+        "description": "公開リポジトリ45件で行ったリリース・公開・配布手順の調査の記録（実装1・同梱候補3。版番号の再入力の廃止、既存版の上書き防止、現状維持の判断）",
+    },
+    {
         "id": "cross-repo-favicon",
         "source": "notes/cross-repo/2026-12-favicon.md",
         "description": "GitHub Pages の公開サイト24件の favicon 整備と棚卸しの記録（今回設定14・設定済み10。空指定と外部URL検査、Jekyll テーマでの設定方法）",

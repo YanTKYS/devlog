@@ -12,6 +12,7 @@ devlog 自体（ログの収集・生成、閲覧UI、運用、デザイン）�
 
 ## 2026-12
 
+- **2026-12-31** リリース・公開・配布手順の簡素化の記録を `notes/cross-repo/` に追加し、閲覧UIの「ノート」から読めるようにした（[記録](notes/cross-repo/2026-12-release-process.md)、Issue [#51](https://github.com/YanTKYS/devlog/issues/51)）
 - **2026-12-27** 公開サイトの favicon 整備と棚卸しの記録を `notes/cross-repo/` に追加し、閲覧UIの「ノート」から読めるようにした（[記録](notes/cross-repo/2026-12-favicon.md)、Issue [#48](https://github.com/YanTKYS/devlog/issues/48)）
 - **2026-12-19** 複数リポジトリにまたがる改善の実施記録を `notes/cross-repo/` にまとめ、閲覧UIの「ノート」から読めるようにした。一覧と、GitHub Actions の更新・改名・デザイン Skill の適用・文書整備・UI/UX 評価・テスト保守の6記録を追加した。公開リポジトリの公開情報だけを根拠とする（[一覧](notes/cross-repo/README.md)、Issue [#45](https://github.com/YanTKYS/devlog/issues/45)）
 - **2026-12-19** GitHub Actions の公式Actionを予防保守として更新した（checkout v4→v7、setup-python v5→v7、configure-pages v5→v6、upload-pages-artifact v3→v5、deploy-pages v4→v5）。Pages のビルドジョブでは、push しないため checkout の認証情報を保持しないようにした。実行条件・権限・公開内容は変えていない（Issue [#43](https://github.com/YanTKYS/devlog/issues/43)）
