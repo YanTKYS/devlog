@@ -79,6 +79,11 @@ PUBLIC_NOTES = (
         "description": "複数リポジトリにまたがる改善の実施記録の一覧と、記録の目的・書き方・更新方法",
     },
     {
+        "id": "cross-repo-cc0-mit",
+        "source": "notes/cross-repo/2026-12-cc0-mit-review.md",
+        "description": "デザイン系5リポジトリの CC0 と MIT の適用範囲の棚卸しと再評価の記録（公開済みの CC0 は維持、紙面見本は今後の新作から MIT とする提案）",
+    },
+    {
         "id": "cross-repo-release-process",
         "source": "notes/cross-repo/2026-12-release-process.md",
         "description": "公開リポジトリ45件で行ったリリース・公開・配布手順の調査の記録（実装1・同梱候補3。版番号の再入力の廃止、既存版の上書き防止、現状維持の判断）",

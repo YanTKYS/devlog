@@ -313,7 +313,7 @@ class NoteLinkTests(unittest.TestCase):
         self.assertEqual(out[4], "[t](#notes/a/h) [ang](<#notes/b>) ![i](https://github.com/o/r/blob/main/img.png)")
 
 
-PUBLISHED_NOTE_IDS = ["free-apis", "ai-coding-tools", "personal-agents", "design-skill-reuse", "cross-repo", "cross-repo-release-process", "cross-repo-favicon", "cross-repo-github-actions", "cross-repo-repository-rename", "cross-repo-design-skill", "cross-repo-docs-rules", "cross-repo-watch-ui-ux", "cross-repo-test-maintenance"]
+PUBLISHED_NOTE_IDS = ["free-apis", "ai-coding-tools", "personal-agents", "design-skill-reuse", "cross-repo", "cross-repo-cc0-mit", "cross-repo-release-process", "cross-repo-favicon", "cross-repo-github-actions", "cross-repo-repository-rename", "cross-repo-design-skill", "cross-repo-docs-rules", "cross-repo-watch-ui-ux", "cross-repo-test-maintenance"]
 
 
 class NotesBuildTests(unittest.TestCase):
