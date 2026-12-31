@@ -83,7 +83,8 @@ AI 支援で作ったものに著作権があるか、誰に帰属するかは�
 | okinawa-patterns サイト印・名称、`docs/` 直下の合成見本 | 対象外 | 印と名称は対象外のまま。見本は MIT も可 | 必要になれば見本に適用できる | 紹介用で、再利用の需要は確認していない | 変更不要 |
 | **design-lab** サイト・文書・テンプレート・Skill の試作 | 自作部分は MIT | MIT | なし | 方針と一致 | 変更不要 |
 | design-lab に組み込んだ CC0 素材 | CC0 | 素材の条件に従う | README の対象外の記載を補える | 各ファイルの注記は正しい。README は `site/slides/decks/` だけを挙げ、`site/experiments/marp-slides/` に触れていない | **現行表示の整理候補** |
-| design-lab `docs/`・`examples/` の画像（183点。`docs/slides/images/` を除く。例外の `k-shore.svg` の写しを含む） | 原則として対象外（自作の確認が未了） | 自作と確認できれば MIT | 確認後に適用 | 確認前に許諾を広げない | 権利確認待ち |
+| design-lab `docs/`・`examples/` の画像のうち、MIT と明記されているもの（7点） | 自作部分は MIT。`docs/slides/independent/` の3点は[その場所の README](https://github.com/YanTKYS/design-lab/blob/bd56a767b4c68a62b042bacfe9cb39d8dcb9f090/docs/slides/independent/README.md)に明記。`examples/` の自作素材 SVG 4点は、design-skills の MIT の素材と同一 | MIT | README の対象外の例外に補える | ルートの README は画像を一律に対象外とし、例外は `k-shore.svg` の写しと `docs/slides/images/` だけ | **現行表示の整理候補** |
+| design-lab `docs/`・`examples/` のそのほかの画像（176点。`docs/slides/images/` を除く） | 対象外（自作の確認が未了） | 自作と確認できれば MIT | 確認後に適用 | 確認前に許諾を広げない。[`m-courtyard`](https://github.com/YanTKYS/design-lab/tree/bd56a767b4c68a62b042bacfe9cb39d8dcb9f090/examples/m-courtyard-fleet-inspection) と [`n-stencil`](https://github.com/YanTKYS/design-lab/tree/bd56a767b4c68a62b042bacfe9cb39d8dcb9f090/examples/n-stencil-workshop-registration) の見本の画面写真4点は、同じフォルダーに MIT の `LICENSE` があり、範囲の確認が要る | 権利確認待ち |
 | **design-skills** 7つの Skill、素材、文書、画像 | MIT | MIT | なし | 各 Skill に `LICENSE` を同梱 | 変更不要 |
 | **itoman-design** サイト、30案の実装、文書、30の Skill | 許諾できる部分は MIT | MIT | なし | 各 Skill に `LICENSE` を同梱 | 変更不要 |
 | itoman-design の図版（SVG 25点・WebP 13点、ソース内の SVG）、README・共有用などの画像 | 対象外 | 出所を確認できるものだけ MIT | 確認後に個別に適用 | 素材ごとの再配布の根拠が未確認。Skill には入っていない | 権利確認待ち |
@@ -107,7 +108,7 @@ AI 支援で作ったものに著作権があるか、誰に帰属するかは�
 
 | 時期 | リポジトリ | 範囲 |
 | --- | --- | --- |
-| 次の関連 PR に同梱（任意） | design-lab | README の「ライセンス」の対象外の1項目に、`site/experiments/marp-slides/` の山並みの背景（文様集の `ridges`、CC0）を加える |
+| 次の関連 PR に同梱（任意） | design-lab | README の「ライセンス」の対象外の1項目に、`site/experiments/marp-slides/` の山並みの背景（文様集の `ridges`、CC0）を加える。`docs/` の画像を対象外とする項目の例外に、MIT と明記済みの `docs/slides/independent/` の画像と、design-skills と同一の素材 SVG を加え、許諾済みの画像と未確認の画像を区別する |
 | MIT の紙面見本を初めて加えるとき | okinawa-patterns | `LICENSE.md`、`docs/rights.md`、`docs/designs/README.md` と、ルートの `README.md`・`license.html` の「紙面見本11案」の記載で、既存34点と新作を書き分ける。新作には背景16案と同じ形で許諾文を添える |
 
 それ以外のリポジトリと、過去のタグ・リリース・履歴・`LICENSE` は変更しません。
