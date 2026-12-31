@@ -28,6 +28,7 @@ on:
       - "notes/personal-agents.md"
       - "notes/design-skill-reuse.md"
       - "notes/cross-repo/README.md"
+      - "notes/cross-repo/2026-12-release-process.md"
       - "notes/cross-repo/2026-12-favicon.md"
       - "notes/cross-repo/2026-12-github-actions-maintenance.md"
       - "notes/cross-repo/2026-12-repository-rename.md"
