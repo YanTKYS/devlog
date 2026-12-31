@@ -19,7 +19,7 @@
 | markdownutil | 2026-12-29 | PR | [#74 スライド背景画像の設定を全スライド共通に限定する（#73）](https://github.com/YanTKYS/markdownutil/pull/74) |
 | markdown-library | 2026-12-18 | PR | [#21 AGENTS.md に開発時の最低限の固有ルールを明文化する (#20)](https://github.com/YanTKYS/markdown-library/pull/21) |
 | nestsuite | 2026-12-19 | PR | [#614 GitHub Actionsの依存バージョン更新・セキュリティ点検 (#613)](https://github.com/YanTKYS/nestsuite/pull/614) |
-| news-watch | 2026-12-29 | PR | [#50 docs: 現行運用の文書を最新化し、改善候補の独立文書を廃止 (#49)](https://github.com/YanTKYS/news-watch/pull/50) |
+| news-watch | 2026-12-30 | direct commit | [`c5d3b10` chore: collect news 2026-12-30](https://github.com/YanTKYS/news-watch/commit/c5d3b1055811685ce2b7e8a420acc93457c070c3) |
 | nonpaper | 2026-12-19 | PR | [#26 ci: GitHub Actionsの依存Actionを更新 (checkout v7 / setup-dotnet v6)](https://github.com/YanTKYS/nonpaper/pull/26) |
 | pdfengine | 2026-12-27 | PR | [#127 依存ライブラリの保守：pypdf 7.4.2・Pillow 13への更新と版の下限の見直し（Issue #126）](https://github.com/YanTKYS/pdfengine/pull/127) |
 | proxypac | 2026-12-27 | PR | [#15 公開サイトにfaviconを設定（SVG data URI埋め込み）](https://github.com/YanTKYS/proxypac/pull/15) |
