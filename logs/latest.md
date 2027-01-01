@@ -9,17 +9,17 @@
 | chouseisan | 2026-12-26 | PR | [#55 保存中の障害から既存データを保護し、更新APIに最小限のCSRF対策を追加する（Issue #54）](https://github.com/YanTKYS/chouseisan/pull/55) |
 | clock | 2026-12-27 | PR | [#49 公開サイトにfaviconを設定（Issue #48）](https://github.com/YanTKYS/clock/pull/49) |
 | desknets-noticer | 2026-12-13 | PR | [#8 設定画面にデザイン案「美々の水平線」を適用する](https://github.com/YanTKYS/desknets-noticer/pull/8) |
-| devlog | 2026-12-27 | PR | [#49 公開サイトのfavicon整備と棚卸しを記録する（#48）](https://github.com/YanTKYS/devlog/pull/49) |
+| devlog | 2026-12-31 | PR | [#52 リリース・公開・配布手順の横断調査を記録する（#51）](https://github.com/YanTKYS/devlog/pull/52) |
 | fusen | 2026-12-27 | PR | [#23 公開サイトに付箋モチーフの favicon を追加](https://github.com/YanTKYS/fusen/pull/23) |
 | idontlovepdf | 2026-12-27 | PR | [#17 faviconを設定する（SVGをHTML内に埋め込み）](https://github.com/YanTKYS/idontlovepdf/pull/17) |
-| idontlovepdf-engine | 2026-12-27 | PR | [#36 公開サイトにfaviconを設定 (#35)](https://github.com/YanTKYS/idontlovepdf-engine/pull/36) |
+| idontlovepdf-engine | 2026-12-31 | PR | [#38 Release時の版番号入力を廃止し、既存版の上書きを防止する](https://github.com/YanTKYS/idontlovepdf-engine/pull/38) |
 | kanban | 2026-12-27 | PR | [#30 iKanban.htmlにfaviconを設定 (#29)](https://github.com/YanTKYS/kanban/pull/30) |
 | lgpwmng | 2026-12-27 | PR | [#38 公開ドキュメントにfaviconを設定 (#37)](https://github.com/YanTKYS/lgpwmng/pull/38) |
 | mailexporter | 2026-11-29 | PR | [#14 CHANGELOG.mdの整備（主要な変更履歴の記録）](https://github.com/YanTKYS/mailexporter/pull/14) |
 | markdownutil | 2026-12-29 | PR | [#74 スライド背景画像の設定を全スライド共通に限定する（#73）](https://github.com/YanTKYS/markdownutil/pull/74) |
 | markdown-library | 2026-12-18 | PR | [#21 AGENTS.md に開発時の最低限の固有ルールを明文化する (#20)](https://github.com/YanTKYS/markdown-library/pull/21) |
 | nestsuite | 2026-12-19 | PR | [#614 GitHub Actionsの依存バージョン更新・セキュリティ点検 (#613)](https://github.com/YanTKYS/nestsuite/pull/614) |
-| news-watch | 2026-12-30 | direct commit | [`c5d3b10` chore: collect news 2026-12-30](https://github.com/YanTKYS/news-watch/commit/c5d3b1055811685ce2b7e8a420acc93457c070c3) |
+| news-watch | 2026-12-31 | direct commit | [`7b8652e` chore: collect news 2026-12-31](https://github.com/YanTKYS/news-watch/commit/7b8652edf965b00b7d93ee4a0f18dad009c5728e) |
 | nonpaper | 2026-12-19 | PR | [#26 ci: GitHub Actionsの依存Actionを更新 (checkout v7 / setup-dotnet v6)](https://github.com/YanTKYS/nonpaper/pull/26) |
 | pdfengine | 2026-12-27 | PR | [#127 依存ライブラリの保守：pypdf 7.4.2・Pillow 13への更新と版の下限の見直し（Issue #126）](https://github.com/YanTKYS/pdfengine/pull/127) |
 | proxypac | 2026-12-27 | PR | [#15 公開サイトにfaviconを設定（SVG data URI埋め込み）](https://github.com/YanTKYS/proxypac/pull/15) |
