@@ -25,7 +25,7 @@
 | proxypac | 2026-12-27 | PR | [#15 公開サイトにfaviconを設定（SVG data URI埋め込み）](https://github.com/YanTKYS/proxypac/pull/15) |
 | signage | 2026-12-27 | PR | [#51 公開サイトに favicon を設定（SVG data URI）](https://github.com/YanTKYS/signage/pull/51) |
 | since | 2026-12-27 | PR | [#21 公開サイトにfaviconを設定 (#20)](https://github.com/YanTKYS/since/pull/21) |
-| sheltermatch | 2026-12-19 | PR | [#64 GitHub Actionsの依存バージョン更新：checkout v7・setup-python v7（#63）](https://github.com/YanTKYS/sheltermatch/pull/64) |
+| sheltermatch | 2027-01-01 | PR | [#66 ハザードデータの取得・投入手順と判定結果の注意事項を更新する（#65）](https://github.com/YanTKYS/sheltermatch/pull/66) |
 | slide | 2026-12-27 | PR | [#18 バンドル内包のmarkdown-itを14.4.1へ更新する（#17）](https://github.com/YanTKYS/slide/pull/18) |
 | whiteboard | 2026-12-18 | PR | [#17 docs: AGENTS.md に開発時の最低限の固有ルールを明文化 (#16)](https://github.com/YanTKYS/whiteboard/pull/17) |
 | winevtview | 2026-11-29 | PR | [#5 CHANGELOG.md の整備（主要な変更履歴の記録）](https://github.com/YanTKYS/winevtview/pull/5) |
